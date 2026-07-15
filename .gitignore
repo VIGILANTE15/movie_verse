@@ -31,11 +31,18 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
 
 # typescript
 *.tsbuildinfo
 
-# generated native folders
+# iOS native folder is not used in this Android assignment
 /ios
-/android
+
+# Android local/generated files
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties

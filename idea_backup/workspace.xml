@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="329d52a6-f610-459a-937f-feff2016a299" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/MovieVerse.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/deviceManager.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/markdown.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/app.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/expo-server.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/api/tmdb.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/MovieCard.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/MovieListItem.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/MovieRow.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/StateView.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/constants/colors.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/constants/config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/constants/storageKeys.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/context/AuthContext.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/context/FavoriteContext.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/context/WatchlistContext.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/hooks/useDebounce.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/navigation/AppNavigator.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/navigation/ProtectedScreen.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/screens/DetailScreen/DetailScreen.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/screens/FavoriteScreen/FavoriteScreen.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/screens/HomeScreen/HomeScreen.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/screens/LoginScreen/LoginScreen.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/screens/ProfileScreen/ProfileScreen.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/screens/RegisterScreen/RegisterScreen.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/screens/SearchScreen/SearchScreen.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/screens/SplashScreen/SplashScreen.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/screens/WatchlistScreen/WatchlistScreen.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/storage.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/movie.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/validation.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/App.js" beforeDir="false" afterPath="$PROJECT_DIR$/App.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app.json" beforeDir="false" afterPath="$PROJECT_DIR$/app.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3EvlxNDZkR7VVNRhiBdLh7NnFw8" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.MovieVerse.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Unnamed.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;com.google.services.firebase.aqiPopupShown&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/rakat/AndroidStudioProjects/MovieVerse&quot;,
+    &quot;show.migrate.to.gradle.popup&quot;: &quot;false&quot;
+  }
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="329d52a6-f610-459a-937f-feff2016a299" name="Changes" comment="" />
+      <created>1781067172023</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781067172023</updated>
+    </task>
+    <servers />
+  </component>
+</project>
